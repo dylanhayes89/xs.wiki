@@ -30,4 +30,4 @@ Các cột dọc của từng tỉnh được chia khoảng cách rộng rãi, g
 Hãy giữ cho mình một tâm lý thoải mái, thong thả đối chiếu từng giải một từ dưới lên trên và chúc bà con gặp nhiều may mắn!
 #xsmn_tructiep #tientrinhquayso #mothuonglive #xosothienphu #kqxsmn
 
-Xem thêm: [(https://vimeo.com/1209426755)](https://vimeo.com/1209426755)](https://vimeo.com/1209426755)](https://vimeo.com/1209426755)
+Xem thêm:https://vimeo.com/1209426755
